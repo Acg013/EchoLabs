@@ -1,0 +1,173 @@
+import { ListeningPreset, VoiceProfile } from '../types/listening';
+
+export const VOICE_PROFILES: VoiceProfile[] = [
+  {
+    id: 'Kore',
+    label: 'Kore',
+    toneEs: 'Cálida, nítida y natural',
+    toneEn: 'Warm, crisp, and natural',
+  },
+  {
+    id: 'Puck',
+    label: 'Puck',
+    toneEs: 'Cercana, ágil y expresiva',
+    toneEn: 'Upbeat, conversational, expressive',
+  },
+  {
+    id: 'Charon',
+    label: 'Charon',
+    toneEs: 'Serena, profunda y envolvente',
+    toneEn: 'Calm, deep, and measured',
+  },
+  {
+    id: 'Fenrir',
+    label: 'Fenrir',
+    toneEs: 'Firme, intensa y dramática',
+    toneEn: 'Confident, grounded, dramatic',
+  },
+  {
+    id: 'Zephyr',
+    label: 'Zephyr',
+    toneEs: 'Ligera, amable y fluida',
+    toneEn: 'Light, friendly, and smooth',
+  },
+];
+
+export const LISTENING_PRESETS: ListeningPreset[] = [
+  {
+    id: 'tiktok-lighthouse',
+    title: 'El misterio del faro sin tripulación',
+    categoryEs: 'Historia TikTok · Suspenso',
+    categoryEn: 'TikTok Story · Mystery',
+    audioLanguage: 'es',
+    level: 'B2',
+    mode: 'single',
+    accent: 'latino',
+    stylePreset: 'tiktok',
+    voice: 'Fenrir',
+    text: `En diciembre de 1900, un barco se acercó a una isla remota en Escocia y descubrió algo que hasta hoy nadie ha podido explicar. El faro estaba completamente intacto. La mesa tenía la comida servida, el reloj de pared seguía funcionando y las camas estaban hechas. Pero los tres fareros habían desaparecido sin dejar rastro. Lo más inquietante estaba en el diario de bitácora: la última entrada hablaba de una tormenta brutal... aunque ese día el cielo estuvo totalmente despejado.`,
+  },
+  {
+    id: 'tiktok-five-seconds',
+    title: 'El truco psicológico de los 5 segundos',
+    categoryEs: 'Historia TikTok · Curiosidades',
+    categoryEn: 'TikTok Story · Psychology',
+    audioLanguage: 'es',
+    level: 'B1',
+    mode: 'single',
+    accent: 'mexico',
+    stylePreset: 'tiktok',
+    voice: 'Puck',
+    text: `¿Por qué te cuesta tanto levantarte de la cama aunque ya estés despierto? Tu cerebro tarda exactamente cinco segundos en inventar una excusa lógica para que no hagas lo que tienes que hacer. Por eso, si cuentas hacia atrás: cinco, cuatro, tres, dos, uno y te mueves antes de llegar a cero, interrumpes el piloto automático. No es magia, es simplemente ganarle la carrera a tu propia mente antes de que negocie contigo.`,
+  },
+  {
+    id: 'coffee-catchup',
+    title: 'Morning Coffee Catch-Up',
+    categoryEs: 'Listening · Vida cotidiana',
+    categoryEn: 'Listening · Everyday Life',
+    audioLanguage: 'en',
+    level: 'B1',
+    mode: 'dialogue',
+    accent: 'american',
+    stylePreset: 'conversational',
+    voice: 'Kore',
+    dialogue: {
+      speakerAName: 'Emma',
+      speakerBName: 'Liam',
+      voiceA: 'Kore',
+      voiceB: 'Puck',
+      turns: [
+        {
+          speaker: 'A',
+          text: "Hey Liam! I didn't expect to run into you here before nine. Are you grabbing a coffee before work?",
+        },
+        {
+          speaker: 'B',
+          text: "|Yeah|, I actually moved my morning commute earlier this week. Trying to beat the downtown traffic, you know?",
+        },
+        {
+          speaker: 'A',
+          text: 'Oh, smart move. Has it made much of a difference so far?',
+        },
+        {
+          speaker: 'B',
+          text: "Honestly, it saves me almost twenty minutes each way. Plus, this place makes the best oat latte on the block.",
+        },
+        {
+          speaker: 'A',
+          text: '<laugh> Fair enough! Well, we should definitely catch up properly this Friday if you are free after five.',
+        },
+        {
+          speaker: 'B',
+          text: 'Sounds great. Text me later and we can pick a spot.',
+        },
+      ],
+    },
+  },
+  {
+    id: 'remote-habits',
+    title: 'Designing Focus in a Noisy World',
+    categoryEs: 'Listening · Podcast',
+    categoryEn: 'Listening · Podcast',
+    audioLanguage: 'en',
+    level: 'B2',
+    mode: 'single',
+    accent: 'british',
+    stylePreset: 'podcast',
+    voice: 'Charon',
+    text: `Have you ever noticed how hard it is to finish a single thought without checking your phone? Most of us blame willpower, yet research suggests our surroundings do most of the heavy lifting. When you leave your phone in another room for just forty-five minutes, your brain gradually shifts from reactive scanning to deep focus. Start small: pick one morning task, silence your notifications, and give yourself permission to work at a steady, unhurried pace.`,
+  },
+  {
+    id: 'cambridge-travel',
+    title: 'Checking In at Gate 14',
+    categoryEs: 'Listening · Tipo examen',
+    categoryEn: 'Listening · Exam Style',
+    audioLanguage: 'en',
+    level: 'B1',
+    mode: 'dialogue',
+    accent: 'british',
+    stylePreset: 'exam',
+    voice: 'Zephyr',
+    dialogue: {
+      speakerAName: 'Agent',
+      speakerBName: 'Daniel',
+      voiceA: 'Zephyr',
+      voiceB: 'Fenrir',
+      turns: [
+        {
+          speaker: 'A',
+          text: 'Good morning. May I see your passport and booking confirmation, please?',
+        },
+        {
+          speaker: 'B',
+          text: "Sure, here you go. By the way, I was wondering if there are any window seats left on the Edinburgh flight?",
+        },
+        {
+          speaker: 'A',
+          text: 'Let me check the seat map for you. We do have row twelve available, though it is just behind the wing.',
+        },
+        {
+          speaker: 'B',
+          text: "Row twelve works perfectly for me. Also, will my carry-on bag need to go into the hold today?",
+        },
+        {
+          speaker: 'A',
+          text: "No, the flight isn't completely full, so you can keep it in the overhead locker. Boarding begins at ten thirty from gate fourteen.",
+        },
+      ],
+    },
+  },
+  {
+    id: 'urban-forests',
+    title: 'Why Cities Are Planting Micro-Forests',
+    categoryEs: 'Listening · Reportaje',
+    categoryEn: 'Listening · Documentary',
+    audioLanguage: 'en',
+    level: 'C1',
+    mode: 'single',
+    accent: 'american',
+    stylePreset: 'news',
+    voice: 'Fenrir',
+    text: `Across densely populated neighborhoods, urban planners are turning small, neglected lots into dense pockets of native woodland known as micro-forests. Unlike traditional parks with neatly spaced trees and manicured lawns, these compact ecosystems mimic natural forest layers. Within just three years, they can cool surrounding pavement by several degrees, absorb heavy stormwater runoff, and restore local bird and pollinator habitats right beside busy city streets.`,
+  },
+];
